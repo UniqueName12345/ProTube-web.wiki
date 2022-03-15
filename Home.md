@@ -1,0 +1,1 @@
+Welcome to the ProTube-web wiki! This is about the frontend to Youtube called "ProTube" that unlocks the features of YouTube Red / Premium **for free**. Think WolfreeAlpha but for YouTube.
